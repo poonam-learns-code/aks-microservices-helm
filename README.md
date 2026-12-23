@@ -87,7 +87,7 @@ aks-microservices-helm/
 │           ├── frontend.yaml
 │           └── redis.yaml
 ├── screenshots/
-│   ├── 03-aks-node-ready.png
+│   ├── 02-aks-node-ready.png
 │   ├── 04-helm-pods-svc.png
 │   ├── 05-live-app-v1.png
 │   ├── 06-live-app-v2.png
@@ -156,7 +156,7 @@ az group delete --name rg-aks-microservices --yes --no-wait
 ## Screenshots
 
 ### 1. AKS Node Ready
-![AKS Node Ready](screenshots/03-aks-node-ready.png)
+![AKS Node Ready](screenshots/02-aks-node-ready.png)
 
 ### 2. Helm Deployment — Pods & LoadBalancer Service
 ![Pods and Services](screenshots/04-helm-pods-svc.png)
